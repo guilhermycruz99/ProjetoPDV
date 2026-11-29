@@ -82,5 +82,6 @@ public class MenuPrincipal {
                 System.out.println("opção inválida!");
             }
         }
+        entrada.close();
     }
 }
