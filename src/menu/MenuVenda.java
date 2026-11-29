@@ -17,6 +17,7 @@ public class MenuVenda {
     private CadastroCliente cadastroCliente;
     private CadastroVendedor cadastroVendedor;
     private Carrinho carrinho;
+    private Venda ultimaVenda;
     private Scanner entrada;
 
     public MenuVenda(Catalogo catalogo, Estoque estoque, CadastroCliente cadastroCliente, CadastroVendedor cadastroVendedor, Scanner entrada) {
@@ -109,10 +110,16 @@ public class MenuVenda {
         Venda venda = new Venda(carrinho, estoque, cliente, vendedor);
 
         if (venda.confirmar()) {
+
+            ultimaVenda = venda;
+
             Recibo recibo = new Recibo(venda);
             recibo.imprimir();
 
             carrinho.limpar();
         }
+    }
+    public Venda getUltimaVenda() {
+        return ultimaVenda;
     }
 }

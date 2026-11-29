@@ -25,9 +25,9 @@ public class MenuPrincipal {
         CadastroVendedor cadastroVendedor = new CadastroVendedor();
         MenuVendedor menuVendedor = new MenuVendedor(cadastroVendedor, entrada);
 
-        MenuRelatorio menuRelatorio = new MenuRelatorio(catalogo, estoque, cadastroCliente, cadastroVendedor, entrada);
-
         MenuVenda menuVenda = new MenuVenda(catalogo, estoque, cadastroCliente, cadastroVendedor, entrada);
+
+        MenuRelatorio menuRelatorio = new MenuRelatorio(catalogo, estoque, cadastroCliente, cadastroVendedor, entrada, menuVenda);
 
         estoque.cadastrarEstoque("001", 10);
         estoque.cadastrarEstoque("002", 10);
@@ -50,7 +50,7 @@ public class MenuPrincipal {
             System.out.println(" 2 - Gerenciar estoque");
             System.out.println(" 3 - Gerenciar clientes");
             System.out.println(" 4 - Gerenciar vendedor");
-            System.out.println(" 5 - Relatório Geral");
+            System.out.println(" 5 - Relatório geral");
             System.out.println(" 6 - Realizar venda");
             System.out.println(" 0 - Sair\n");
             System.out.print("Escolha uma opção: ");

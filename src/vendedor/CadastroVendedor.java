@@ -33,7 +33,7 @@ public class CadastroVendedor {
         if (vendedores.isEmpty()) {
             System.out.println("Nenhum vendedor cadastrado!");
         } else {
-            System.out.println("---- Todos os vendedores cadastrados ----");
+            System.out.println("---- Todos os vendedores cadastrados ----\n");
 
             for (Vendedor vendedor : vendedores.values()) {
                 System.out.println("Nome: " + vendedor.getNome());

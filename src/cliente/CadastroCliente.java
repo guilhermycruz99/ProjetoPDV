@@ -33,14 +33,13 @@ public class CadastroCliente {
         if (clientes.isEmpty()) {
             System.out.println("Nenhum cliente cadastrado!");
         } else {
-            System.out.println("---- Todos os clientes cadastrados ----");
+            System.out.println("---- Todos os clientes cadastrados ----\n");
 
             for (Cliente cliente : clientes.values()) {
                 System.out.println("Nome: " + cliente.getNome());
                 System.out.println("CPF: " + cliente.getCpf());
                 System.out.println("Telefone: " + cliente.getTel());
-                System.out.println("-----------------------------");
-                System.out.println();
+                System.out.println("\n-----------------------------\n");
             }
         }
     }
